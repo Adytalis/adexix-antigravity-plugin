@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "adexix",
+  "displayName": "Adexix",
+  "version": "0.2.8",
+  "description": "Catch up on your Adexix project and answer decision cards, with every agent reading the same project record. Signs in to your Adexix account.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Adytalis Ltd",
+    "url": "https://adexix.com"
+  },
+  "homepage": "https://adexix.com",
+  "keywords": [
+    "adexix",
+    "project",
+    "decisions",
+    "planning",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Catch me up on my Adexix project",
+    "Which decisions are waiting on me in Adexix?",
+    "List the features in my Adexix project and their stages"
+  ],
+  "skills": "./skills"
+}
